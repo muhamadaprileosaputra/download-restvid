@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>RESTVID — Official App</title>
+<meta name="description" content="RESTVID adalah platform media sosial video untuk menonton, membuat, dan berbagi video pendek maupun panjang.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.container{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080808eF;backdrop-filter:blur(15px);border-bottom:1px solid #222}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#888}
+.navlinks{display:flex;gap:28px;font-size:13px;color:#aaa}
+.navlinks a:hover{color:white}
+.menu{display:none}
+.hero{padding:110px 0 90px;text-align:center}
+.tag{display:inline-block;border:1px solid #444;border-radius:30px;padding:7px 15px;color:#bbb;font-size:11px;letter-spacing:2px}
+.hero h1{font-size:clamp(48px,10vw,95px);line-height:1.05;letter-spacing:-5px;margin:28px 0 15px}
+.hero h1 span{color:#777}
+.hero h2{font-size:20px;color:#ddd;font-weight:400}
+.hero p{max-width:620px;margin:18px auto 30px;color:#999;font-size:15px}
+.btn{display:inline-block;background:#fff;color:#080808;padding:15px 27px;border-radius:8px;font-weight:bold;font-size:13px;transition:.25s}
+.btn:hover{background:#ccc;transform:translateY(-3px)}
+.secondary{color:#aaa;font-size:12px;margin-top:18px}
+.visual{margin:65px auto 0;max-width:850px;min-height:240px;border:1px solid #333;border-radius:20px;background:radial-gradient(ellipse at center,#292929,#101010 65%);display:flex;align-items:center;justify-content:center;flex-direction:column}
+.visual strong{font-size:clamp(35px,8vw,75px);letter-spacing:8px}
+.visual small{color:#888;letter-spacing:4px;margin-top:12px}
+section{padding:85px 0;border-top:1px solid #202020}
+.eyebrow{font-size:11px;color:#888;letter-spacing:3px;margin-bottom:13px}
+.heading{font-size:clamp(30px,5vw,48px);letter-spacing:-1px;margin-bottom:18px}
+.description{max-width:700px;color:#999;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
+.card{padding:27px;border:1px solid #292929;border-radius:13px;background:#101010;transition:.25s}
+.card:hover{border-color:#777;transform:translateY(-4px)}
+.card .symbol{font-size:25px;margin-bottom:20px}
+.card h3{font-size:17px;margin-bottom:9px}
+.card p{font-size:13px;color:#999}
+.note{font-size:11px;color:#777;margin-top:18px}
+.download{background:#f2f2f2;color:#080808;border-radius:18px;padding:55px 30px;text-align:center;margin-top:30px}
+.download p{color:#555;margin:10px auto 25px;max-width:500px;font-size:14px}
+.download .btn{background:#080808;color:white}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+.step{border-left:2px solid #555;padding:10px 20px}
+.step b{font-size:12px;color:#888}
+.step h3{font-size:16px;margin:7px 0}
+.step p{font-size:13px;color:#999}
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:30px}
+.person{padding:25px;border:1px solid #292929;border-radius:12px}
+.person small{color:#888;letter-spacing:2px;font-size:10px}
+.person h3{font-size:23px;margin-top:8px}
+footer{padding:35px 0;border-top:1px solid #222;text-align:center;color:#777;font-size:11px;letter-spacing:1px}
+footer strong{color:#eee}
+@media(max-width:650px){
+ .navlinks{display:none}
+ .menu{display:block;color:#aaa;font-size:12px}
+ .hero{padding:85px 0 65px}
+ .hero h1{letter-spacing:-3px}
+ section{padding:65px 0}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:1fr}
+ .team{grid-template-columns:1fr}
+ .card{padding:20px}
+}
+@media(max-width:390px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="#">RESTVID<span>.</span></a>
+<div class="navlinks">
+<a href="#about">ABOUT</a>
+<a href="#features">FEATURES</a>
+<a href="#download">DOWNLOAD</a>
+<a href="#team">TEAM</a>
+</div>
+<a class="menu" href="#download">GET APP ↗</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="container">
+<div class="hero">
+<div class="tag">YOUR NEXT GENERATION SOCIAL MEDIA</div>
+<h1>WELCOME TO<br><span>RESTVID.</span></h1>
+<h2>Watch. Create. Share.</h2>
+<p>Tempat untuk menemukan video menarik, membagikan kreativitas, dan terhubung melalui konten video pendek maupun panjang dalam satu platform.</p>
+<a href="#download" class="btn">GET RESTVID APP ↗</a>
+<div class="secondary">ONE PLATFORM. ENDLESS CREATIVITY.</div>
+<div class="visual">
+<strong>RESTVID.</strong>
+<small>WATCH · CREATE · SHARE</small>
+</div>
+</div>
+
+<section id="about">
+<div class="eyebrow">01 — ABOUT RESTVID</div>
+<h2 class="heading">More than just videos.</h2>
+<p class="description">
+RESTVID adalah platform media sosial berbasis video yang menggabungkan pengalaman video pendek seperti TikTok dan video berdurasi panjang seperti YouTube. Pengguna nantinya dapat menonton, membuat, dan membagikan video melalui satu platform.
+<br><br>
+Website ini merupakan halaman resmi untuk mendapatkan aplikasi RESTVID, bukan website untuk mengunduh berbagai aplikasi lainnya.
+</p>
+</section>
+
+<section id="features">
+<div class="eyebrow">02 — PLATFORM FEATURES</div>
+<h2 class="heading">Explore RESTVID.</h2>
+<p class="description">Fitur yang direncanakan untuk pengalaman media sosial yang lebih lengkap.</p>
+<div class="grid">
+<div class="card"><div class="symbol">▶</div><h3>RESTVID Shorts</h3><p>Pengalaman menonton video pendek vertikal.</p></div>
+<div class="card"><div class="symbol">▣</div><h3>RESTVID Video</h3><p>Tempat menonton dan membagikan video panjang.</p></div>
+<div class="card"><div class="symbol">◎</div><h3>Creator Profile</h3><p>Profil pengguna dan identitas kreator.</p></div>
+<div class="card"><div class="symbol">♡</div><h3>Like & Comment</h3><p>Berinteraksi dengan konten dan kreator.</p></div>
+<div class="card"><div class="symbol">⌕</div><h3>Search & Explore</h3><p>Menjelajahi berbagai video dan konten.</p></div>
+<div class="card"><div class="symbol">＋</div><h3>Follow & Subscribe</h3><p>Mengikuti kreator dan mendapatkan konten terbaru.</p></div>
+</div>
+<p class="note">* Fitur di atas merupakan gambaran fitur yang direncanakan dan dapat berubah sesuai versi aplikasi.</p>
+</section>
+
+<section id="download">
+<div class="eyebrow">03 — GET THE APPLICATION</div>
+<h2 class="heading">Your next video experience starts here.</h2>
+<p class="description">Dapatkan aplikasi RESTVID melalui halaman unduhan resminya.</p>
+<div class="download">
+<div style="font-size:11px;letter-spacing:3px">OFFICIAL APPLICATION</div>
+<h2 style="font-size:35px;margin-top:10px">RESTVID APP</h2>
+<p>Satu aplikasi untuk pengalaman video pendek dan panjang. Ikuti informasi rilis aplikasi RESTVID.</p>
+<a class="btn" href="https://langeonet.my.id" target="_blank" rel="noopener">DOWNLOAD RESTVID ↗</a>
+<p style="font-size:11px;margin-top:18px">Link unduhan sementara. Akan diperbarui saat aplikasi tersedia.</p>
+</div>
+</section>
+
+<section>
+<div class="eyebrow">04 — INSTALLATION GUIDE</div>
+<h2 class="heading">Get started in 3 steps.</h2>
+<div class="steps">
+<div class="step"><b>STEP 01</b><h3>Open Download Page</h3><p>Tekan tombol download RESTVID pada halaman ini.</p></div>
+<div class="step"><b>STEP 02</b><h3>Download Application</h3><p>Ikuti petunjuk unduhan setelah file aplikasi resmi tersedia.</p></div>
+<div class="step"><b>STEP 03</b><h3>Install & Enjoy</h3><p>Instal aplikasi sesuai petunjuk dan mulai jelajahi RESTVID.</p></div>
+</div>
+</section>
+
+<section id="team">
+<div class="eyebrow">05 — THE PEOPLE BEHIND RESTVID</div>
+<h2 class="heading">Meet the team.</h2>
+<p class="description">Dibangun dengan ide dan kreativitas untuk menghadirkan pengalaman media sosial baru.</p>
+<div class="team">
+<div class="person"><small>SOCIAL MEDIA OWNER</small><h3>APRILEO</h3></div>
+<div class="person"><small>DEVELOPER</small><h3>ALDRIC</h3></div>
+<div class="person"><small>ADMINISTRATOR</small><h3>APRILEO</h3></div>
+<div class="person"><small>ADMINISTRATOR</small><h3>ALDRIC</h3></div>
+</div>
+</section>
+</div>
+</main>
+
+<footer>
+<div class="container">
+<strong>BY RESTVID TEAM</strong><br><br>
+WATCH. CREATE. SHARE.<br>
+© 2026 RESTVID. ALL RIGHTS RESERVED.
+</div>
+</footer>
+
+</body>
+</html>
